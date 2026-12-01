@@ -28,4 +28,9 @@ Try nail polish shades on a photo of your hand. Polishly detects and recolors na
     <td><img src="assets/screenshot_2.png" width="220" alt="Polishly Google Play screenshot 2"></td>
     <td><img src="assets/screenshot_3.png" width="220" alt="Polishly Google Play screenshot 3"></td>
   </tr>
+  <tr>
+    <td><img src="assets/screenshot_4.png" width="220" alt="Polishly Google Play screenshot 4"></td>
+    <td><img src="assets/screenshot_5.png" width="220" alt="Polishly Google Play screenshot 5"></td>
+    <td><img src="assets/screenshot_6.png" width="220" alt="Polishly Google Play screenshot 6"></td>
+  </tr>
 </table>
